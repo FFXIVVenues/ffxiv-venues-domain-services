@@ -106,7 +106,7 @@
     <PackageReference Include="Serilog.Extensions.Logging" Version="10.0.0" />
     <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
     <PackageReference Include="FFXIVVenues.VenueModels" Version="14.2.0" />
-    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.2.0" />
     <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.9" />
     <PackageReference Include="TimeZoneConverter" Version="7.2.0" />
     <PackageReference Include="WolverineFx.RabbitMQ" Version="6.15.0" />
