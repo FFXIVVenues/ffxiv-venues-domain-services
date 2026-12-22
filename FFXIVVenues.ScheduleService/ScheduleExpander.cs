@@ -102,7 +102,7 @@ public class ScheduleExpander(DomainDataContext db)
                     newOpeninigs.Add(new Opening
                     {
                         VenueId = venue.Id,
-                        Start = scheduleOverride.Start.ToUniversalTime(),
+                        Start = scheduleOverride.End.ToUniversalTime(),
                         End = opening.End.ToUniversalTime(),
                         Source = opening.Source,
                         Status = opening.Status,
@@ -133,7 +133,7 @@ public class ScheduleExpander(DomainDataContext db)
                 }
             }
 
-            openings.RemoveAll(openings.Contains);
+            openings.RemoveAll(o => toRemove.Contains(o));
             openings.AddRange(newOpeninigs);
         }
     }
